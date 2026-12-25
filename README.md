@@ -10,7 +10,7 @@ This project analyzes the marks of 50 students using Python, Pandas, and Matplot
 - Matplotlib
 
 ## Project Features
-- Created a dataset of 50 students.
+- Created a dataset of students.
 - Analyzed student marks in Maths, Science, and English.
 - Checked missing values.
 - Calculated average marks.
